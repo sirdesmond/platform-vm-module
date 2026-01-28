@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: virtual-machine-module
+  description: Provisions a VM
+  annotations:
+    github.com/project-slug: undefined/undefined
+  tags:
+    - terraform
+    - infrastructure
+    - ec2
+spec:
+  type: resource
+  lifecycle: experimental
+  owner: group:default/platform-team
